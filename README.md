@@ -8,7 +8,7 @@
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1100&color=38BDF8&center=true&vCenter=true&width=780&lines=Software+Engineer;Full+Stack+JavaScript+Developer;React+%C2%B7+Next.js+%C2%B7+Node.js;Dashboards%2C+APIs%2C+and+web+apps" alt="Typing animation introducing Aziz Naseer" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1100&color=38BDF8&center=true&vCenter=true&width=780&lines=Software+Engineer;Full+Stack+JavaScript+Developer;Dashboards%2C+APIs%2C+and+web+apps" alt="Typing animation introducing Aziz Naseer" />
 
 <br/>
 
@@ -30,7 +30,7 @@
 
 I am **Aziz Naseer**, a software engineer who builds web apps, mobile apps, dashboards, and API-backed tools.
 
-My public work sits in the JavaScript ecosystem. I use **React**, **Next.js**, and **Vite** on the frontend, **Node.js** and **Express** on the backend, and **MySQL**, **MongoDB**, and **Firebase** for data.
+I work across frontend, backend, and data, with a focus on clean interfaces and reliable reporting.
 
 <br/>
 
@@ -40,24 +40,45 @@ My public work sits in the JavaScript ecosystem. I use **React**, **Next.js**, a
 
 <div align="center">
 
-<img src="./assets/stack.gif" alt="Animated illustration of languages and tools" width="100%" />
+<img src="https://skillicons.dev/icons?i=js" alt="JavaScript" width="64" height="64" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" width="64" height="64" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=html" alt="HTML" width="64" height="64" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=css" alt="CSS" width="64" height="64" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=react" alt="React" width="64" height="64" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=nextjs" alt="Next.js" width="64" height="64" />
 
 <br/><br/>
 
-<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,vite,nodejs,express,mysql,mongodb,firebase,tailwind,html,css,git,github,vscode,vercel&perline=9" alt="Technology icons" />
+<img src="https://skillicons.dev/icons?i=vite" alt="Vite" width="64" height="64" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" width="64" height="64" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=express" alt="Express" width="64" height="64" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=tailwind" alt="Tailwind CSS" width="64" height="64" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" width="64" height="64" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=mongodb" alt="MongoDB" width="64" height="64" />
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=firebase" alt="Firebase" width="64" height="64" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=git" alt="Git" width="64" height="64" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=github" alt="GitHub" width="64" height="64" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=vscode" alt="VS Code" width="64" height="64" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=vercel" alt="Vercel" width="64" height="64" />
 
 </div>
-
-<br/>
-
-| Area | Tools |
-| --- | --- |
-| Languages | JavaScript, TypeScript, HTML, CSS |
-| Frontend | React, Next.js, Vite, Tailwind CSS |
-| Backend | Node.js, Express |
-| Mobile | React Native, Expo |
-| Data | MySQL, MongoDB, Firebase |
-| Workflow | Git, GitHub, VS Code, Vercel |
 
 <br/>
 
@@ -77,31 +98,14 @@ My public work sits in the JavaScript ecosystem. I use **React**, **Next.js**, a
 
 <br/>
 
-<img src="./assets/projects.gif" alt="Featured projects section header" width="100%" />
-
-<br/>
-
-| Project | What it is | Stack | Live |
-| --- | --- | --- | --- |
-| [easypaisa-campaign](https://github.com/devaziz2/easypaisa-campaign) | Campaign dashboard frontend | Next.js, React, Tailwind, Recharts | — |
-| [havex](https://github.com/devaziz2/havex) | Next.js web app | Next.js, React, Tailwind, Framer Motion | [havex.vercel.app](https://havex.vercel.app) |
-| [voip-calculator](https://github.com/devaziz2/voip-calculator) | VoIP price calculator | Next.js, React, Tailwind | [voip-calculator.vercel.app](https://voip-calculator.vercel.app) |
-| [LearnQuran](https://github.com/devaziz2/LearnQuran) | Learning web app | Vite, React, TypeScript, Tailwind | [learn-quran-omega.vercel.app](https://learn-quran-omega.vercel.app) |
-| [Quran](https://github.com/devaziz2/Quran) | Quran web app | Vite, React, TypeScript, Tailwind | — |
-| [ExpenseZen](https://github.com/devaziz2/ExpenseZen) | Expense tracking mobile app | Expo, React Native, Firebase | — |
-| [expensezen-web](https://github.com/devaziz2/expensezen-web) | ExpenseZen web app | Next.js, React, Firebase, ApexCharts | — |
-| [expensezen-backend](https://github.com/devaziz2/expensezen-backend) | ExpenseZen API | Node.js, Express, MongoDB | — |
-
-<br/>
-
 <img src="./assets/work.gif" alt="Currently working with section header" width="100%" />
 
 <br/>
 
 - Campaign and sales dashboards
 - Multi-source reporting UIs
-- Next.js frontends connected to Node.js APIs
-- MySQL-backed operational data
+- Frontend apps connected to APIs
+- Operational data reporting
 
 <br/>
 
